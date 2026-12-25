@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Поварская книга</title>
+<meta name="description" content="Личная книга рецептов: граммы, калории, шаги">
+<meta name="theme-color" content="#1d3fa5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <header class="top">
+    <a class="brand" href="#/">Поварская книга</a>
+    <a class="btn primary" href="#/new">Новый рецепт</a>
+  </header>
+  <input id="search" type="search" placeholder="Название или продукт" aria-label="Поиск рецептов" autocomplete="off">
+  <nav id="cats" class="cats" aria-label="Категории"></nav>
+  <div id="list" class="list"></div>
+  <a id="sync" class="sync" href="#/settings"></a>
+</aside>
+<main id="main" class="main" tabindex="-1"></main>
+<div id="toast" class="toast" role="status" hidden></div>
+<datalist id="products"></datalist>
+<script src="app.js"></script>
+</body>
+</html>
