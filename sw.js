@@ -1,6 +1,6 @@
 // Приложение открывается из кэша мгновенно и без сети, а обновление подтягивается в фоне
-const CACHE = 'cookbook-v1';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'cookbook-v2';
+const FILES = ['./', 'index.html', 'style.css', 'data.js', 'starter.js', 'sync.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
